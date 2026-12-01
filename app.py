@@ -1,7 +1,6 @@
 from flask import Flask 
 import os 
-app = Flask(_name_) 
-@app.route('/') 
+
 def home(): 
     return 'Hello from SDP!' 
 if _name_ == '_main_': 
